@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found | Mwewa Nkandu</title>
+  <meta name="description" content="This page is not on Mwewa Nkandu's portfolio.">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#FAFAF8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0D1117" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <script>
+(function () {
+  document.documentElement.classList.add("js");
+  try {
+    var stored = localStorage.getItem("theme");
+    if (stored === "light" || stored === "dark") {
+      document.documentElement.setAttribute("data-theme", stored);
+    }
+  } catch (err) {}
+})();
+</script>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/">Mwewa Nkandu</a>
+      <div class="header-actions">
+        <button type="button" class="icon-button" id="theme-toggle" aria-pressed="false" aria-label="Switch to dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path fill="currentColor" d="M14.5 3.1A8.2 8.2 0 1 0 20.9 14 6.6 6.6 0 0 1 14.5 3.1z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" fill="currentColor"/>
+            <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M12 2.5v2.2M12 19.3V21.5M2.5 12h2.2M19.3 12h2.2M5.1 5.1l1.6 1.6M17.3 17.3l1.6 1.6M18.9 5.1l-1.6 1.6M6.7 17.3l-1.6 1.6"/>
+            </g>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="content" class="missing" tabindex="-1">
+    <div class="wrap">
+      <p class="eyebrow">404</p>
+      <h1>This page is not on the site.</h1>
+      <p>The link may be out of date. The portfolio home page has the projects, skills and contact links.</p>
+      <a class="button" href="/">Back to the portfolio</a>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Mwewa Nkandu</p>
+      <p><a href="mailto:mwewabarry1@gmail.com">mwewabarry1@gmail.com</a></p>
+      <p><a href="https://www.linkedin.com/in/mwewa-nkandu-91b99530b" rel="noopener">LinkedIn</a></p>
+      <p><a href="https://github.com/mwewankandu/mwewankandu.github.io" rel="noopener">View source</a></p>
+    </div>
+  </footer>
+  <script src="/script.js"></script>
+</body>
+</html>

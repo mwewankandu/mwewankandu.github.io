@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mwewa Nkandu | Software, Data &amp; Network Security | Lusaka</title>
+  <meta name="description" content="Portfolio of Mwewa Nkandu, November 2026 BSc Computer Science (Network/Information Security) graduate from the University of Zambia. Hackathon-winning MundaLink, a live SME business app, OTP Shield and ML projects.">
+  <link rel="canonical" href="https://mwewankandu.github.io/">
+  <meta name="author" content="Mwewa Nkandu">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#FAFAF8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0D1117" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="Mwewa Nkandu | Software, Data &amp; Network Security | Lusaka">
+  <meta property="og:description" content="Portfolio of Mwewa Nkandu, November 2026 BSc Computer Science (Network/Information Security) graduate from the University of Zambia. Hackathon-winning MundaLink, a live SME business app, OTP Shield and ML projects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mwewankandu.github.io/">
+  <meta property="og:image" content="https://mwewankandu.github.io/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mwewa Nkandu. Software developer, network and security, and data.">
+  <meta property="og:locale" content="en">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mwewa Nkandu | Software, Data &amp; Network Security | Lusaka">
+  <meta name="twitter:description" content="Portfolio of Mwewa Nkandu, November 2026 BSc Computer Science (Network/Information Security) graduate from the University of Zambia. Hackathon-winning MundaLink, a live SME business app, OTP Shield and ML projects.">
+  <meta name="twitter:image" content="https://mwewankandu.github.io/assets/og-image.png">
+  <meta name="twitter:image:alt" content="Mwewa Nkandu. Software developer, network and security, and data.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/favicon-180.png">
+  <link rel="preload" href="assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+(function () {
+  document.documentElement.classList.add("js");
+  try {
+    var stored = localStorage.getItem("theme");
+    if (stored === "light" || stored === "dark") {
+      document.documentElement.setAttribute("data-theme", stored);
+    }
+  } catch (err) {}
+})();
+</script>
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mwewa Nkandu",
+    "url": "https://mwewankandu.github.io/",
+    "jobTitle": "Computer Science graduate",
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "University of Zambia"
+    },
+    "email": "mwewabarry1@gmail.com",
+    "telephone": "+260963727977",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Lusaka",
+      "addressCountry": "Zambia"
+    },
+    "sameAs": [
+      "https://github.com/mwewankandu",
+      "https://www.linkedin.com/in/mwewa-nkandu-91b99530b"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!--
+    TODO markers in this file:
+    - CV: the file is /cv.pdf. Links use download="Mwewa_Nkandu_CV.pdf" and stay hidden if that file is not served.
+    - photo: search for "TODO: photo"
+    - project screenshots: search for "TODO: screenshot"
+  -->
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">Mwewa Nkandu</a>
+      <div class="header-actions">
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <button type="button" class="icon-button" id="theme-toggle" aria-pressed="false" aria-label="Switch to dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path fill="currentColor" d="M14.5 3.1A8.2 8.2 0 1 0 20.9 14 6.6 6.6 0 0 1 14.5 3.1z"/>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" fill="currentColor"/>
+            <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M12 2.5v2.2M12 19.3V21.5M2.5 12h2.2M19.3 12h2.2M5.1 5.1l1.6 1.6M17.3 17.3l1.6 1.6M18.9 5.1l-1.6 1.6M6.7 17.3l-1.6 1.6"/>
+            </g>
+          </svg>
+        </button>
+        <a class="button button-secondary cv-link" href="/cv.pdf" download="Mwewa_Nkandu_CV.pdf" hidden>CV</a>
+      </div>
+      <nav id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#journey">Journey</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" tabindex="-1">
+    <section class="hero" id="top" aria-labelledby="intro-heading">
+      <div class="wrap">
+        <!-- TODO: photo. Save a portrait as assets/portrait.webp and uncomment.
+        <img class="portrait" src="assets/portrait.webp" width="240" height="240" alt="Portrait of Mwewa Nkandu">
+        -->
+        <p class="eyebrow">Lusaka, Zambia · BSc Computer Science (Credit), University of Zambia · November 2026 graduate · Network/Information Security</p>
+        <h1 id="intro-heading">Mwewa Nkandu</h1>
+        <p class="subhead">Software developer · Network &amp; security · Data</p>
+        <p class="lede">I build practical apps for real local problems and ship them. I won a place at the Grok Bot Lusaka Hackathon with MundaLink, an AI marketplace assistant for Zambian farmers; led the team behind a live business app for Zambian SMEs; built an Android app that protects people from OTP scams; and trained an ML model that spots plant diseases.</p>
+        <p class="target">Looking for an internship where I can bring software, data and networking skills together.</p>
+        <div class="actions">
+          <a class="button" href="#projects">View projects</a>
+          <a class="button button-secondary" href="https://github.com/mwewankandu" rel="noopener" aria-label="Mwewa Nkandu on GitHub">GitHub</a>
+          <a class="button button-secondary cv-link" href="/cv.pdf" download="Mwewa_Nkandu_CV.pdf" hidden>Download CV</a>
+          <a class="button button-secondary" href="mailto:mwewabarry1@gmail.com">Email me</a>
+          <a class="button button-secondary" href="https://www.linkedin.com/in/mwewa-nkandu-91b99530b" rel="noopener">LinkedIn</a>
+        </div>
+        <div class="award">
+          <span class="badge badge-award">Hackathon winner</span>
+          <p class="award-text">Grok Bot Lusaka Hackathon, 20 Nov 2026, AfricaWorks Lusaka: MundaLink selected as one of 3 winning projects from 16 submissions; built solo.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="wrap">
+        <h2 id="projects-heading">Projects</h2>
+        <div class="project-grid">
+          <article class="card">
+            <!-- TODO: screenshot. Save a 16:10 image as assets/projects/mundalink.webp (max width 1600) and uncomment this figure.
+            <figure class="shot">
+              <img src="assets/projects/mundalink.webp" width="1600" height="1000" alt="MundaLink demo with produce listings and the chat panel." loading="lazy" decoding="async">
+            </figure>
+            -->
+            <p class="tech-strip">JavaScript · Node.js · Grok API</p>
+            <div class="card-body">
+              <p class="card-meta">
+                <span class="badge badge-award">Hackathon winner</span>
+                <time datetime="2026-11-20">20 Nov 2026</time>
+              </p>
+              <h3>MundaLink</h3>
+              <p><span class="kicker">Problem</span> Zambian farmers struggle to find buyers for their produce.</p>
+              <p><span class="kicker">Built</span> A JavaScript and Node.js AI marketplace assistant that connects Zambian farmers with buyers. Farmers can list produce and buyers can search what is actually available, including through a Grok chat in English, Bemba, or Nyanja, with optional voice input. Listings and prices are stored in JSON files; sample rows are labelled as demo data. This is a hackathon demo you can run locally, not a production deployment.</p>
+              <p><span class="kicker">Role</span> I built it solo. It was one of 3 winning projects from 16 submissions.</p>
+              <ul class="chips" aria-label="MundaLink stack">
+                <li>JavaScript</li>
+                <li>Node.js</li>
+                <li>Grok API</li>
+              </ul>
+              <p class="project-links">
+                <a href="https://github.com/mwewankandu/mundalink" rel="noopener" aria-label="View MundaLink code on GitHub">View code <span aria-hidden="true">→</span></a>
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <!-- TODO: screenshot. Save a 16:10 image as assets/projects/smart-sme.webp (max width 1600) and uncomment this figure.
+            <figure class="shot">
+              <img src="assets/projects/smart-sme.webp" width="1600" height="1000" alt="Smart SME Business Management System on Android or the web." loading="lazy" decoding="async">
+            </figure>
+            -->
+            <p class="tech-strip">Flutter · Dart · Firebase · Riverpod</p>
+            <div class="card-body">
+              <p class="card-meta">
+                <span class="badge badge-live">Live</span>
+                <span class="badge">Final-year capstone</span>
+                <time datetime="2026">2026</time>
+              </p>
+              <h3>Smart SME Business Management System</h3>
+              <p><span class="kicker">Problem</span> Zambian small businesses keeping paper records.</p>
+              <p><span class="kicker">Built</span> An Android and web app with inventory and low-stock alerts, checkout for cash, credit and mobile money, customer credit, reports and an admin module.</p>
+              <p><span class="kicker">Role</span> I led a 3-person team and owned the architecture and security.</p>
+              <ul class="chips" aria-label="Smart SME stack">
+                <li>Flutter</li>
+                <li>Dart</li>
+                <li>Firebase</li>
+                <li>Riverpod</li>
+              </ul>
+              <p class="project-links">
+                <a href="https://sme-system-19a03.web.app/" rel="noopener" aria-label="Open the Smart SME live app">Live app <span aria-hidden="true">↗</span></a>
+                <a href="https://github.com/mwewankandu/sme-system" rel="noopener" aria-label="View Smart SME code on GitHub">View code <span aria-hidden="true">→</span></a>
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <!-- TODO: screenshot. Save a 16:10 image as assets/projects/otp-shield.webp (max width 1600) and uncomment this figure.
+            <figure class="shot">
+              <img src="assets/projects/otp-shield.webp" width="1600" height="1000" alt="OTP Shield full-screen warning on an Android phone." loading="lazy" decoding="async">
+            </figure>
+            -->
+            <p class="tech-strip">Kotlin · Jetpack Compose · FastAPI · PostgreSQL</p>
+            <div class="card-body">
+              <p class="card-meta">
+                <span class="badge">Active</span>
+                <time>Oct–Nov 2026</time>
+              </p>
+              <h3>OTP Shield</h3>
+              <p><span class="kicker">Problem</span> OTP scams, where a one-time code arrives by SMS during a call from an unknown number.</p>
+              <p><span class="kicker">What it does</span> An Android app that detects that pattern, shows a full-screen warning, and lets the user report the caller to ZICTA (*707#). FastAPI backend on Render with Neon PostgreSQL, HMAC-hashed numbers, per-IP rate limiting, and a password-protected Chart.js dashboard.</p>
+              <p><span class="kicker">Role</span> I built an Android app that protects people from OTP scams.</p>
+              <ul class="chips" aria-label="OTP Shield stack">
+                <li>Kotlin</li>
+                <li>Jetpack Compose</li>
+                <li>FastAPI</li>
+                <li>PostgreSQL</li>
+              </ul>
+              <p class="project-links">
+                <a href="https://github.com/mwewankandu/otp-shield" rel="noopener" aria-label="View OTP Shield code on GitHub">View code <span aria-hidden="true">→</span></a>
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <!-- TODO: screenshot. Save a 16:10 image as assets/projects/plant-disease.webp (max width 1600) and uncomment this figure.
+            <figure class="shot">
+              <img src="assets/projects/plant-disease.webp" width="1600" height="1000" alt="Plant Disease Detection screen showing a classified leaf photo." loading="lazy" decoding="async">
+            </figure>
+            -->
+            <p class="tech-strip">TensorFlow · Flask · Flutter · Python</p>
+            <div class="card-body">
+              <p class="card-meta">
+                <time>Jan–Feb 2026</time>
+              </p>
+              <h3>Plant Disease Detection</h3>
+              <p><span class="kicker">What it does</span> An image classifier for plant diseases (MobileNetV2, fine-tuned, exported to TFLite), served through a Flask API to a Flutter mobile app.</p>
+              <p><span class="kicker">Role</span> I trained an ML model that spots plant diseases.</p>
+              <ul class="chips" aria-label="Plant Disease Detection stack">
+                <li>TensorFlow</li>
+                <li>Flask</li>
+                <li>Flutter</li>
+                <li>Python</li>
+              </ul>
+              <p class="project-links">
+                <a href="https://github.com/mwewankandu/plant_disease_detection" rel="noopener" aria-label="View Plant Disease Detection code on GitHub">View code <span aria-hidden="true">→</span></a>
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <h3 id="more-work">More work</h3>
+        <div class="more-grid">
+          <article class="card">
+            <p class="tech-strip">Python · XGBoost · scikit-learn</p>
+            <div class="card-body">
+              <p class="card-meta"><time datetime="2025-09">Sep 2025</time></p>
+              <h4>Fraud Detection Model</h4>
+              <p>Credit-card fraud classifier for imbalanced data, using SMOTE, hyperparameter search and threshold tuning. The code is in the GitHub repository named IDS.</p>
+              <ul class="chips" aria-label="Fraud detection model stack">
+                <li>Python</li>
+                <li>XGBoost</li>
+                <li>scikit-learn</li>
+              </ul>
+              <p class="project-links">
+                <a href="https://github.com/mwewankandu/IDS" rel="noopener" aria-label="View the fraud detection model code on GitHub">View code <span aria-hidden="true">→</span></a>
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <p class="tech-strip">Node.js · SQLite</p>
+            <div class="card-body">
+              <p class="card-meta"><span class="badge">Pilot</span></p>
+              <h4>CivicWatch Zambia</h4>
+              <p>A small web app for reporting street problems to Lusaka City Council and following what the council does about them. Residents send a photo, a map pin and a landmark and get a reference number. Staff move a report through a status and leave a public note, and a progress page shows open work, resolved work, and where bins, dumping and drains are piling up. The build puts the city's clean-up first: overflowing bins, illegal dumping and blocked drainage, alongside potholes and broken streetlights. It is a local pilot that runs on one computer, with reports in a SQLite file and photos in a folder next to it. There is no hosted database.</p>
+              <ul class="chips" aria-label="CivicWatch Zambia stack">
+                <li>Node.js</li>
+                <li>SQLite</li>
+              </ul>
+              <p class="project-links">
+                <a href="https://github.com/mwewankandu/civicwatch-zambia" rel="noopener" aria-label="View CivicWatch Zambia code on GitHub">View code <span aria-hidden="true">→</span></a>
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <p class="tech-strip">SQL · BigQuery · Looker</p>
+            <div class="card-body">
+              <h4>Google Cloud Data Analytics Capstone</h4>
+              <p>End-to-end business case study: SQL analysis to find trends, then dashboards to share the findings.</p>
+              <ul class="chips" aria-label="Google Cloud data analytics capstone stack">
+                <li>SQL</li>
+                <li>BigQuery</li>
+                <li>Looker</li>
+              </ul>
+              <!-- TODO: code or live link. Uncomment and replace the URL when one exists.
+              <p class="project-links">
+                <a href="https://example.com" rel="noopener" aria-label="View the Google Cloud Data Analytics Capstone">View code <span aria-hidden="true">→</span></a>
+              </p>
+              -->
+            </div>
+          </article>
+
+          <article class="card">
+            <p class="tech-strip">AWS S3 · IAM · KMS</p>
+            <div class="card-body">
+              <p class="card-meta"><span class="badge">Cloud security</span></p>
+              <h4>AWS S3 Cloud Security</h4>
+              <p>Bucket policies and ACLs, encryption at rest (SSE-S3/KMS) and in transit, and fine-grained IAM permissions.</p>
+              <ul class="chips" aria-label="AWS S3 cloud security stack">
+                <li>AWS S3</li>
+                <li>IAM</li>
+                <li>KMS</li>
+              </ul>
+              <!-- TODO: code or live link. Uncomment and replace the URL when one exists.
+              <p class="project-links">
+                <a href="https://example.com" rel="noopener" aria-label="View the AWS S3 cloud security work">View code <span aria-hidden="true">→</span></a>
+              </p>
+              -->
+            </div>
+          </article>
+
+          <article class="card">
+            <p class="tech-strip">Database design · Full stack</p>
+            <div class="card-body">
+              <p class="card-meta"><span class="badge">Team project</span></p>
+              <h4>University Library Management System</h4>
+              <p>Team project: database schema, CRUD functions and an interface for books, patrons and borrowing records.</p>
+              <ul class="chips" aria-label="University library system stack">
+                <li>Database design</li>
+                <li>Full stack</li>
+              </ul>
+              <!-- TODO: code or live link. Uncomment and replace the URL when one exists.
+              <p class="project-links">
+                <a href="https://example.com" rel="noopener" aria-label="View the University Library Management System code">View code <span aria-hidden="true">→</span></a>
+              </p>
+              -->
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="wrap">
+        <h2 id="skills-heading">Skills</h2>
+        <div class="skill-group">
+          <h3>Mobile and web</h3>
+          <ul class="chips">
+            <li>Flutter</li>
+            <li>Dart</li>
+            <li>Riverpod</li>
+            <li>Kotlin</li>
+            <li>Jetpack Compose</li>
+            <li>JavaScript</li>
+            <li>HTML</li>
+            <li>CSS</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Backend and cloud</h3>
+          <ul class="chips">
+            <li>Node.js</li>
+            <li>Firebase Auth</li>
+            <li>Cloud Firestore</li>
+            <li>Firebase Hosting</li>
+            <li>FastAPI</li>
+            <li>Flask</li>
+            <li>PostgreSQL</li>
+            <li>Neon</li>
+            <li>Render</li>
+            <li>AWS</li>
+            <li>Google Cloud</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Data and ML</h3>
+          <ul class="chips">
+            <li>Python</li>
+            <li>SQL</li>
+            <li>BigQuery</li>
+            <li>Looker</li>
+            <li>Excel</li>
+            <li>TensorFlow / Keras</li>
+            <li>TFLite</li>
+            <li>XGBoost</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Networking</h3>
+          <ul class="chips">
+            <li>TCP/IP</li>
+            <li>Subnetting</li>
+            <li>OSPF</li>
+            <li>EIGRP</li>
+            <li>Cisco IOS</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Security and systems</h3>
+          <ul class="chips">
+            <li>Firestore security rules</li>
+            <li>HMAC hashing</li>
+            <li>Rate limiting</li>
+            <li>AWS IAM and S3</li>
+            <li>Threat detection</li>
+            <li>Linux (Ubuntu, Kali)</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Leadership</h3>
+          <ul class="chips">
+            <li>Team lead (3 people)</li>
+            <li>Architecture</li>
+            <li>Reports and presentations</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="certifications" aria-labelledby="certifications-heading">
+      <div class="wrap">
+        <h2 id="certifications-heading">Certifications</h2>
+        <div class="cert-grid">
+          <article class="card cert-card">
+            <h3>Cisco</h3>
+            <ul class="cert-list">
+              <li>
+                <span class="cert-name">CCNA: Switching, Routing, and Wireless Essentials</span>
+                <span class="cert-meta">Cisco Networking Academy (NetAcad course completion, not the official CCNA exam) · 10 Nov 2026</span>
+              </li>
+              <li>
+                <span class="cert-name">CCNA: Enterprise Networking, Security, and Automation</span>
+                <span class="cert-meta">Cisco Networking Academy (NetAcad course completion, not the official CCNA exam) · 10 Nov 2026</span>
+              </li>
+              <li>
+                <span class="cert-name">Ethical Hacker</span>
+                <span class="cert-meta">Cisco Networking Academy · Feb 2026</span>
+              </li>
+              <li>
+                <span class="cert-name">CyberOps Associate</span>
+                <span class="cert-meta">Cisco Networking Academy · Sep 2025</span>
+              </li>
+              <li>
+                <span class="cert-name">CCNA: Introduction to Networks</span>
+                <span class="cert-meta">Cisco Networking Academy · Apr 2025</span>
+              </li>
+              <li>
+                <span class="cert-name">IT Essentials: PC Hardware and Software</span>
+                <span class="cert-meta">Cisco Networking Academy · Aug 2024</span>
+              </li>
+            </ul>
+          </article>
+          <article class="card cert-card">
+            <h3>AWS</h3>
+            <ul class="cert-list">
+              <li>
+                <span class="cert-name">AWS Academy Graduate: Cloud Foundations</span>
+                <span class="cert-meta">AWS Academy · 2026</span>
+              </li>
+            </ul>
+          </article>
+          <article class="card cert-card">
+            <h3>Google</h3>
+            <ul class="cert-list">
+              <li>
+                <span class="cert-name">Google Cloud Data Analytics Professional Certificate</span>
+                <span class="cert-meta">Google · Completed</span>
+              </li>
+              <li>
+                <span class="cert-name">Google Cloud Cybersecurity Professional Certificate</span>
+                <span class="cert-meta">Google · In progress</span>
+              </li>
+            </ul>
+          </article>
+          <article class="card cert-card">
+            <h3>Linux (NDG)</h3>
+            <ul class="cert-list">
+              <li>
+                <span class="cert-name">NDG Linux Essentials</span>
+                <span class="cert-meta">NDG / Cisco Networking Academy · Oct 2024</span>
+              </li>
+              <li>
+                <span class="cert-name">NDG Linux Unhatched</span>
+                <span class="cert-meta">NDG · Completed</span>
+              </li>
+            </ul>
+          </article>
+          <article class="card cert-card">
+            <h3>Other</h3>
+            <ul class="cert-list">
+              <li>
+                <span class="cert-name">AI Masterclass: Dynamic Programming, Spiking Neural Networks &amp; Data Mining</span>
+                <span class="cert-meta">Universität Leipzig &amp; UNZA · Completed</span>
+              </li>
+              <li>
+                <span class="cert-name">Basic ICT Skills</span>
+                <span class="cert-meta">University of Zambia · Aug 2023</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="journey" aria-labelledby="journey-heading">
+      <div class="wrap">
+        <h2 id="journey-heading">Journey</h2>
+        <ol class="timeline">
+          <li>
+            <time datetime="2026-11-20">20 Nov 2026</time>
+            <h3>Winner, Grok Bot Lusaka Hackathon</h3>
+            <p>MundaLink selected as one of 3 winning projects from 16 submissions; built solo at AfricaWorks Lusaka.</p>
+          </li>
+          <li>
+            <time datetime="2026-11-13">13 Nov 2026</time>
+            <h3>BSc Computer Science (Credit), UNZA</h3>
+            <p>Final results released; 2026 graduate, Network/Information Security track.</p>
+          </li>
+          <li>
+            <time datetime="2026-11-10">10 Nov 2026</time>
+            <h3>CCNA NetAcad course completions</h3>
+            <p>Switching, Routing &amp; Wireless Essentials; Enterprise Networking, Security &amp; Automation (NetAcad course completions, not the official CCNA exam).</p>
+          </li>
+          <li>
+            <time>Oct–Nov 2026</time>
+            <h3>OTP Shield</h3>
+            <p>Android warning app; backend moved to Postgres with a secured dashboard and rate limiting.</p>
+          </li>
+          <li>
+            <time datetime="2026">2026</time>
+            <h3>Smart SME system goes live</h3>
+            <p>Team lead; Android APK and web app.</p>
+          </li>
+          <li>
+            <time datetime="2026-02">Feb 2026</time>
+            <h3>Ethical Hacker</h3>
+            <p>Cisco Networking Academy.</p>
+          </li>
+          <li>
+            <time>Jan–Feb 2026</time>
+            <h3>Plant Disease Detection</h3>
+            <p>TensorFlow model, Flask API, Flutter app.</p>
+          </li>
+          <li>
+            <time datetime="2025-09">Sep 2025</time>
+            <h3>First ML project and CyberOps Associate</h3>
+            <p>XGBoost fraud-detection model.</p>
+          </li>
+          <li>
+            <time datetime="2025-04">Apr 2025</time>
+            <h3>CCNA: Introduction to Networks</h3>
+            <p>Cisco Networking Academy.</p>
+          </li>
+          <li>
+            <p class="when">2023–2024</p>
+            <h3>IT foundations</h3>
+            <p>Basic ICT Skills, IT Essentials, Linux Essentials.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="wrap">
+        <h2 id="contact-heading">Contact</h2>
+        <p class="lede">Let's build something together. Try the live app, browse my code, and get in touch. I'm looking for an internship where I can bring software, data and networking skills together.</p>
+        <ul class="contact-list">
+          <li>
+            <a href="mailto:mwewabarry1@gmail.com">Email <span class="contact-url">mwewabarry1@gmail.com</span></a>
+          </li>
+          <li>
+            <a href="tel:+260963727977">Phone <span class="contact-url">+260 963 727 977</span></a>
+          </li>
+          <li>
+            <a href="https://github.com/mwewankandu" rel="noopener">GitHub <span class="contact-url">github.com/mwewankandu</span></a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/mwewa-nkandu-91b99530b" rel="noopener">LinkedIn <span class="contact-url">linkedin.com/in/mwewa-nkandu-91b99530b</span></a>
+          </li>
+          <li class="cv-link" hidden>
+            <a href="/cv.pdf" download="Mwewa_Nkandu_CV.pdf">Download CV (PDF)</a>
+          </li>
+          <li>
+            <a href="https://sme-system-19a03.web.app/" rel="noopener" aria-label="Open the Smart SME live app">Smart SME live app <span aria-hidden="true">↗</span></a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Mwewa Nkandu</p>
+      <p><a href="mailto:mwewabarry1@gmail.com">mwewabarry1@gmail.com</a></p>
+      <p><a href="https://www.linkedin.com/in/mwewa-nkandu-91b99530b" rel="noopener">LinkedIn</a></p>
+      <p>Built with plain HTML &amp; CSS, hosted on GitHub Pages</p>
+      <p><a href="https://github.com/mwewankandu/mwewankandu.github.io" rel="noopener">View source</a></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
