@@ -20,9 +20,9 @@ These are already filled in:
 
 To change one, edit the matching `mailto:`, `tel:`, or LinkedIn URL in `index.html`.
 
-### Add the CV
+### Replace the CV
 
-Save the PDF as `cv.pdf` in the repo root, so the site serves it at `/cv.pdf`. The header, hero, and contact links already point there. They stay hidden until a request for `/cv.pdf` succeeds and is not an HTML page. No HTML edit is required. Do not commit a placeholder PDF.
+The current file is `cv.pdf` in the repo root. The header, hero, and contact links point at `/cv.pdf` and download it as `Mwewa_Nkandu_CV.pdf`. Replace `cv.pdf` with the new file and keep that name. The buttons stay hidden if `/cv.pdf` is missing or the server returns an HTML page instead of the PDF.
 
 ### Add a photo or project screenshots
 
@@ -54,4 +54,4 @@ In the repository settings, set GitHub Pages to deploy from the **main** branch 
 | `script.js` | Theme toggle and mobile menu |
 | `assets/og-image.png` | 1200×630 link-preview image |
 | `assets/fonts/` | Self-hosted Inter and JetBrains Mono (SIL Open Font License) |
-| `cv.pdf` | Not included yet. Drop it in the repo root when the CV is ready. |
+| `cv.pdf` | CV served at `/cv.pdf` and downloaded as `Mwewa_Nkandu_CV.pdf`. |
