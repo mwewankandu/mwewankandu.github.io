@@ -1,6 +1,6 @@
 # Mwewa Nkandu
 
-Personal portfolio for Mwewa Nkandu, a November 2026 BSc Computer Science (Network/Information Security) graduate from the University of Zambia. It is a static site: HTML, CSS, and a small script for the theme toggle and mobile menu. No build step and no analytics.
+Personal portfolio for Mwewa Nkandu, a BSc Computer Science (Network/Information Security) graduand at the University of Zambia, awaiting graduation in May 2027. It is a static site: HTML, CSS, and a small script for the theme toggle and mobile menu. No build step and no analytics.
 
 After GitHub Pages is enabled, the site is [https://mwewankandu.github.io/](https://mwewankandu.github.io/).
 
